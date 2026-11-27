@@ -2,6 +2,8 @@
 
 A front-end web project by **Team Binary Brains** (CSE326 Project, Section K3P26YK). FixIt Local connects neighborhood residents with public and private service providers to report issues, monitor response times, and compare provider ratings.
 
+Build with @KASHINATHAN9911 , @aadidevbenny1 , @Paras5791
+
 Try it out now:- https://fixit-local-tau.vercel.app
 ---
 
